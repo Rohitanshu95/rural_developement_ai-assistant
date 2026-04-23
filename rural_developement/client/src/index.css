@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  
+  /* Primary Rural AI Palette */
+  --color-sidebar-bg: #1a1f2b;
+  --color-sidebar-hover: #2d3548;
+  --color-sidebar-active: #3b82f6;
+  
+  --color-dashboard-bg: #f8fafc;
+  --color-card-bg: #ffffff;
+  
+  /* Sector Colors */
+  --color-sector-health: #f43f5e;
+  --color-sector-agri: #22c55e;
+  --color-sector-edu: #3b82f6;
+  --color-sector-jobs: #8b5cf6;
+  
+  /* Status Colors */
+  --color-stat-users: #10b981;
+  --color-stat-consults: #3b82f6;
+  --color-stat-success: #8b5cf6;
+  --color-stat-available: #f59e0b;
+  
+  /* Base Variables for Shadcn-like Utility Support */
+  --color-border: #e2e8f0;
+  --color-input: #e2e8f0;
+  --color-ring: #3b82f6;
+  --color-background: #ffffff;
+  --color-foreground: #020617;
+  
+  --radius-xl: 1rem;
+  --radius-2xl: 1.5rem;
+  
+  --shadow-card: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+  --shadow-card-hover: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+}
+
+@layer base {
+  * {
+    @apply border-border border-solid;
+  }
+  body {
+    @apply bg-dashboard-bg text-slate-900 antialiased;
+    font-family: var(--font-sans);
+  }
+}
+
+/* Custom Utilities */
+@utility glass-card {
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+@utility assistant-card-shadow {
+  box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.05), 0 8px 10px -6px rgb(0 0 0 / 0.05);
+}
+
+/* Transitions */
+.page-transition-enter {
+  opacity: 0;
+  transform: translateY(10px);
+}
+.page-transition-enter-active {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 300ms, transform 300ms;
+}

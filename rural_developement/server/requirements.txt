@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+motor==3.6.1
+beanie
+google-genai
+chromadb
+python-jose[cryptography]
+passlib[bcrypt]
+python-dotenv
+pydantic-settings
+python-multipart
+httpx
+pydantic[email]
+pypdf
